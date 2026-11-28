@@ -1,0 +1,80 @@
+
+
+Arithmetic Operators : + - / *
+Relational/Comparative Operators :  > < >= <= != == ( result boolian)   true/false 1/0 => logical/boolian
+Logical/Boolian Operators :  AND  OR  NOT
+                      &&  ||  !
+
+AND *
+a   b   a and b
+0   0   0
+0   1   0
+1   0   0
+1   1   1
+OR +
+a   b   a OR b
+0   0   0
+0   1   1
+1   0   1
+1   1   1
+ 
+ 
+n1 = 1
+n2 = 4
+n3 = 5   
+ 
+a = n1 > n2 && n1 > n3
+    1 > 4 &&  10 > 5
+    true   &&  true 
+    
+if( n1 > n2 && n1 > n3):
+     
+sum = a + b
+int = int + int
+
+sum = n1 * n2
+60  = 20 * 3
+
+True = 20 > 3
+false= 3 > 5
+
+
+if():
+  dddddddd
+else:
+  dddddddd
+  
+
+c= f -32 * 5/9
+
+  
+01. Write a program to convert Fahrenheit to Celsius
+
+Fahrenheit = 30
+celsius = Fahrenheit * 5 / 9 - 32
+print("Celsius", celsius)
+
+Fahrenheit = float(input("Enter Fahrenheit: "))
+Celsius = (Fahrenheit - 32) * 5 / 9
+print("Celsius: ", Celsius)
+
+02. Write a program to convert Celsius to Fahrenheit
+
+celsius = 28
+Fahrenheit = 9 / 5 * celsius + 32
+print("Fahrenheit", Fahrenheit)
+
+celsius = float(input("Enter Celsius: "))
+Fahrenheit =( celsius * 9/5 ) + 32
+print("The temperature in Fahrenheit is", Fahrenheit)
+
+From Celsius to Fahrenheit - F = (c * 9/5) + 32
+From Fahrenheit to Celsius - c = (F - 32) * 5/9
+ 
+Water freezes at 0 degree celsius = 32 degree Fahrenheit
+Water Boils at 100 degree celsius = 212 degree Fahrenheit .... so,
+
+100 d - 0 d = 100
+212 d - 32 d = 180......If 180/100 = 9/5 and reciprocal when converting into celsius 5/9
+
+
